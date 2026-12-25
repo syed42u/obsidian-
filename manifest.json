@@ -1,0 +1,9 @@
+{
+  "id": "coding-practice",
+  "name": "Coding Practice",
+  "version": "0.6.2",
+  "minAppVersion": "1.10.3",
+  "description": "Practice coding interview problems with Markdown notes, a daily review queue and activity tracking.",
+  "author": "Bo Gao",
+  "isDesktopOnly": true
+}

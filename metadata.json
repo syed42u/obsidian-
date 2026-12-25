@@ -1,0 +1,6 @@
+{
+  "name": "Coding Practice",
+  "description": "Practice coding interview problems with Markdown notes, a daily review queue, FSRS scheduling, and activity tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

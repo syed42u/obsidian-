@@ -1,0 +1,59 @@
+{
+  "name": "obsidian-coding-practice",
+  "version": "0.6.2",
+  "private": true,
+  "description": "Coding practice library and review queue inside Obsidian",
+  "type": "module",
+  "config": {
+    "obsidianConfigDir": ".obsidian"
+  },
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "tsc --noEmit && node esbuild.config.mjs",
+    "build:web": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "deploy": "node deploy.mjs",
+    "lint": "eslint src scripts *.mjs manifest.json package.json LICENSE",
+    "check:catalog": "node scripts/check-catalog.mjs",
+    "verify": "npm run check:catalog && npm run lint && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "happy-dom": "^21.0.4",
+    "obsidian": "^1.14.4",
+    "tailwindcss": "^4.3.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.3.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.9.0",
+    "@google/genai": "^2.4.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^1.82.0",
+    "preact": "10.29.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ts-fsrs": "6.0.1",
+    "xlsx": "^0.18.5",
+    "yaml": "^2.9.1"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  }
+}
